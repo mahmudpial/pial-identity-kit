@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pial Mahmud — Identity Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --main: #1E3A8A;
+    --text: #0F172A;
+    --bg: #F8FAFC;
+    --accent: #0D9488;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 48px 24px;
+  }
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-weight: 700;
+    font-size: 32px;
+    margin-bottom: 4px;
+  }
+  .subtitle {
+    color: var(--accent);
+    font-weight: 500;
+    margin-bottom: 40px;
+  }
+  section { margin-bottom: 36px; }
+  h2 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--main);
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .logo-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .logo-badge {
+    width: 72px;
+    height: 72px;
+    background: var(--main);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--bg);
+    font-weight: 700;
+    font-size: 28px;
+  }
+  .swatches {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .swatch {
+    width: 140px;
+  }
+  .swatch-color {
+    height: 64px;
+    border-radius: 8px;
+    margin-bottom: 6px;
+    border: 1px solid rgba(0,0,0,0.08);
+  }
+  .swatch-label { font-size: 13px; font-weight: 500; }
+  .swatch-hex { font-size: 12px; color: #64748B; }
+  .type-sample {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 20px;
+  }
+  .type-heading { font-weight: 700; font-size: 26px; margin: 0 0 4px 0; }
+  .type-body { font-weight: 400; font-size: 15px; margin: 0; color: var(--text); }
+  .type-meta { font-size: 12px; color: #64748B; margin-top: 10px; }
+  .style-note {
+    background: white;
+    border-left: 4px solid var(--accent);
+    padding: 16px 20px;
+    border-radius: 4px;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  code {
+    background: #E2E8F0;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <h1>Identity Kit</h1>
+    <div class="subtitle">Pial Mahmud — Full-Stack Developer (Laravel &amp; Vue 3)</div>
+
+    <section>
+      <h2>Logo / Favicon</h2>
+      <div class="logo-row">
+        <div class="logo-badge">PM</div>
+        <div style="font-size:14px; color:#64748B;">Monogram in heading font, main color background, near-white text. Same mark scales down for favicon use.</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Type</h2>
+      <div class="type-sample">
+        <p class="type-heading">Heading — Inter Bold / SemiBold</p>
+        <p class="type-body">Body text — Inter Regular. One family, two weights, nothing else competing for attention.</p>
+        <div class="type-meta">Google Fonts — fonts.google.com/specimen/Inter</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Palette</h2>
+      <div class="swatches">
+        <div class="swatch">
+          <div class="swatch-color" style="background:#1E3A8A;"></div>
+          <div class="swatch-label">Main</div>
+          <div class="swatch-hex">#1E3A8A</div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#0F172A;"></div>
+          <div class="swatch-label">Text</div>
+          <div class="swatch-hex">#0F172A</div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#F8FAFC; border:1px solid #CBD5E1;"></div>
+          <div class="swatch-label">Background</div>
+          <div class="swatch-hex">#F8FAFC</div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#0D9488;"></div>
+          <div class="swatch-label">Accent</div>
+          <div class="swatch-hex">#0D9488</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Style Note</h2>
+      <div class="style-note">
+        Fonts: Inter (Bold headings, Regular body). Palette: <code>#1E3A8A</code> (main), <code>#0F172A</code> (text), <code>#F8FAFC</code> (background), <code>#0D9488</code> (accent).<br><br>
+        Mood: quietly confident and technical — the interface disappears so the work (tested systems, real deployments) stays the loudest thing on the page.
+      </div>
+    </section>
+  </div>
+</body>
+</html>
